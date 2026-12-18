@@ -1,12 +1,12 @@
 %define		pkg	osenv
 Summary:	Look up environment settings specific to different operating systems
 Name:		nodejs-%{pkg}
-Version:	0.1.0
-Release:	2
+Version:	0.1.5
+Release:	1
 License:	MIT
 Group:		Development/Libraries
 Source0:	http://registry.npmjs.org/osenv/-/%{pkg}-%{version}.tgz
-# Source0-md5:	91aa897b4cd6d64aa19d6c4ee4ede70a
+# Source0-md5:	09016b743beb9fef834f7250e4798e9a
 URL:		https://github.com/isaacs/osenv
 BuildRequires:	rpmbuild(macros) >= 1.634
 Requires:	nodejs
